@@ -1,0 +1,100 @@
+{
+  "games": [
+    {
+      "id": "the-sourth-link-ch1",
+      "title": "Poppy Playtime: The Sourth Link \u2014 Chapter 1",
+      "shortTitle": "THE SOURTH LINK",
+      "description": "Una nueva historia en el universo de The Sourth Link.",
+      "longDescription": "Ad\u00e9ntrate en una nueva historia ambientada en el universo de The Sourth Link.\n\nLa descripci\u00f3n completa, las caracter\u00edsticas y los detalles de jugabilidad se publicar\u00e1n a medida que avance el desarrollo.",
+      "genre": "Terror \u00b7 Aventura \u00b7 Fangame",
+      "status": "coming_soon",
+      "release": "Build de prueba \u00b7 v0.0.1_1027bv0.1",
+      "image": "assets/images/TheSourthLinkCover.png",
+      "gallery": [
+        "assets/images/SS0.png",
+        "assets/images/SS1.png",
+        "assets/images/SS2.png"
+      ],
+      "requirements": {
+        "minimum": {
+          "os": "Windows 10/11 (64-bit), DirectX 12",
+          "processor": "Intel Core i3-8100 / AMD Ryzen 3 1200",
+          "memory": "8 GB de RAM",
+          "graphics": "NVIDIA GeForce GT 1030 2GB / AMD Radeon RX 550 2GB",
+          "storage": "25 GB available space (SSD recommended)"
+        },
+        "recommended": {
+          "os": "Windows 10/11 (64-bit), DirectX 12",
+          "processor": "Intel Core i5-10600 / AMD Ryzen 5 2600",
+          "memory": "16 GB de RAM",
+          "graphics": "NVIDIA GeForce RTX 2060 / AMD Radeon RX 6600 XT",
+          "storage": "25 GB available space (SSD recommended)"
+        }
+      },
+      "url": "https://github.com/HolaPatixe/Trandersal-Games/releases/download/v0.0.1_1027bv0.1/TheSourthLink.zip",
+      "version": "0.0.1_1027bv0.1",
+      "sha256": "df03d06ab760173051c3560a6880d42e75c1282266e93a0899700dca11b0c189",
+      "size_bytes": 771199122,
+      "install_folder": "The Sourth Link",
+      "executable": "TheSourthLink/Binaries/Win64/TheSourthLink-Win64-Shipping.exe",
+      "developer": "Transdersal Studios",
+      "release_date": "",
+      "updated_at": "",
+      "social_links": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/@Transdersal-Studios"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/4wVn5mkAjd"
+        }
+      ],
+      "donations": [],
+      "updates": [],
+      "is_fangame": true,
+      "fan_game": {
+        "original_work": "Poppy Playtime",
+        "original_developer": "Mob Entertainment",
+        "rights_holder": "Mob Entertainment",
+        "rights_notice": "",
+        "source_url": "https://www.mobentertainment.com/fan-content"
+      }
+    },
+    {
+      "id": "softify",
+      "title": "SOFTIFY",
+      "shortTitle": "SOFTIFY",
+      "description": "Informacion del juego proximamente.",
+      "longDescription": "Informacion del juego proximamente.",
+      "genre": "Por anunciar",
+      "status": "development",
+      "release": "",
+      "image": "",
+      "gallery": [],
+      "requirements": {
+        "minimum": {
+          "os": "Windows 10/11 (64-bit), DirectX 12",
+          "processor": "Intel Core i5-10400 / AMD Ryzen 5 3600",
+          "memory": "16 GB RAM",
+          "graphics": "NVIDIA GeForce GTX 960 4GB / AMD Radeon R9 380 4GB",
+          "storage": "45 GB available space (SSD recommended)"
+        },
+        "recommended": {
+          "os": "Windows 10/11 (64-bit), DirectX 12",
+          "processor": "Por anunciar",
+          "memory": "Por anunciar",
+          "graphics": "Por anunciar",
+          "storage": "45 GB available space (SSD recommended)"
+        }
+      },
+      "developer": "FGStudios",
+      "release_date": "",
+      "updated_at": "",
+      "social_links": [],
+      "donations": [],
+      "updates": [],
+      "is_fangame": false
+    }
+  ]
+}

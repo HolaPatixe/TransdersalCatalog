@@ -1,0 +1,71 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090607">
+  <meta name="description" content="Juegos, ideas y proyectos de Transdersal Studios.">
+  <title>Transdersal Games</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Transdersal Studios, inicio">
+      <span class="brand-mark">TS</span>
+      <span class="brand-name">Transdersal<br><b>Studios</b></span>
+    </a>
+    <nav class="nav" aria-label="Navegación principal">
+      <a class="nav-link active" href="#inicio">⌂ <span>Inicio</span></a>
+      <a class="nav-link" href="#catalogo">🎮 <span>Catálogo</span></a>
+      <a class="nav-link" href="#acerca">ⓘ <span>Acerca de</span></a>
+    </nav>
+    <a class="github-link" href="https://github.com/HolaPatixe" target="_blank" rel="noreferrer" aria-label="GitHub">GH</a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <p class="eyebrow">INDEPENDENT GAME DEVELOPMENT</p>
+        <h1>Transdersal<br><span>Studios</span></h1>
+        <p class="hero-copy">Juegos, ideas y proyectos que dan vida<br class="desktop-only"> a nuevas experiencias.</p>
+        <a class="primary-button" href="#catalogo">🎮 &nbsp;Ver catálogo <span>›</span></a>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="moon"></div>
+        <div class="factory factory-back"></div>
+        <div class="factory factory-front"><span class="tower-letter">P</span><i></i></div>
+        <div class="fence"></div>
+      </div>
+      <div class="hero-bottom-line"></div>
+    </section>
+
+    <section class="catalog section-wrap" id="catalogo">
+      <div class="section-heading">
+        <h2>Nuestro <span>Catálogo</span></h2>
+        <p id="catalog-count">Explora nuestros proyectos</p>
+      </div>
+      <div class="game-grid" id="game-grid" aria-live="polite">
+        <p class="loading">Cargando catálogo...</p>
+      </div>
+    </section>
+
+    <section class="game-detail" id="game-detail" aria-live="polite" hidden>
+      <button class="detail-back" id="detail-back" type="button">← Volver al catálogo</button>
+      <div id="game-detail-content"></div>
+    </section>
+    <section class="about section-wrap" id="acerca">
+      <p class="eyebrow">QUIÉNES SOMOS</p>
+      <h2>Crear. Explorar. <span>Experimentar.</span></h2>
+      <p>Transdersal Studios es un espacio independiente dedicado al desarrollo de videojuegos y proyectos creativos.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> Transdersal Studios. Todos los derechos reservados.</span>
+    <em>“Creando experiencias inolvidables.”</em>
+  </footer>
+</body>
+</html>
+
