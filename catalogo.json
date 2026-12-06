@@ -31,7 +31,7 @@
           "storage": "25 GB available space (SSD recommended)"
         }
       },
-      "url": "https://github.com/HolaPatixe/Trandersal-Games/releases/download/v0.0.1_1027bv0.1/TheSourthLink.zip",
+      "private_download": true,
       "version": "0.0.1_1027bv0.1",
       "sha256": "df03d06ab760173051c3560a6880d42e75c1282266e93a0899700dca11b0c189",
       "size_bytes": 771199122,
