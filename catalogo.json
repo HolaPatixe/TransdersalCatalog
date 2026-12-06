@@ -33,6 +33,15 @@
       },
       "private_download": true,
       "version": "0.0.1_1027bv0.1",
+      "release_tag": "v0.0.1_1027bv0.1",
+      "package_mode": "single",
+      "packages": [
+        {
+          "name": "TheSourthLink.zip",
+          "sha256": "df03d06ab760173051c3560a6880d42e75c1282266e93a0899700dca11b0c189",
+          "size_bytes": 771199122
+        }
+      ],
       "sha256": "df03d06ab760173051c3560a6880d42e75c1282266e93a0899700dca11b0c189",
       "size_bytes": 771199122,
       "install_folder": "The Sourth Link",
