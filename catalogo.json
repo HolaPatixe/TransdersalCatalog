@@ -139,13 +139,24 @@
       "donations": [],
       "updates": [],
       "is_fangame": false,
-      "download_tag": "P&BDSv1.0",
+      "download_tag": "PAndBDSv1.0",
       "download_asset_name": "PIP.BITE.DAYCARE.SHIFT.zip",
       "download_sha256": "db899804e2e1d2ae7e4d1a4a0dcb81ac239b5c924e50612cbc403d1d8fb5ce9b",
       "download_size_bytes": 130224128,
       "executable": "Pip&BiteDaycareShift_v1.0.0.exe",
-      "private_download": false,
-      "version": "1.0.0"
+      "private_download": true,
+      "version": "1.0.0",
+      "release_tag": "PAndBDSv1.0",
+      "packages": [
+        {
+          "name": "PIP.BITE.DAYCARE.SHIFT.zip",
+          "sha256": "db899804e2e1d2ae7e4d1a4a0dcb81ac239b5c924e50612cbc403d1d8fb5ce9b",
+          "size_bytes": 130224128
+        }
+      ],
+      "package_mode": "single",
+      "size_bytes": 130224128,
+      "sha256": "db899804e2e1d2ae7e4d1a4a0dcb81ac239b5c924e50612cbc403d1d8fb5ce9b"
     }
   ]
 }
