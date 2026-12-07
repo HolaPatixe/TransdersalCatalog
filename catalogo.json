@@ -9,11 +9,11 @@
       "genre": "Terror · Aventura · Fangame",
       "status": "pre-alpha",
       "release": "Build de prueba · v0.0.1_1027bv0.1",
-      "image": "assets/images/TheSourthLinkCover.png",
+      "image": "assets/images/TheSourthLinkCover/TheSourthLinkCover.png",
       "gallery": [
-        "assets/images/SS0.png",
-        "assets/images/SS1.png",
-        "assets/images/SS2.png"
+        "assets/images/TheSourthLinkCover/SS0.png",
+        "assets/images/TheSourthLinkCover/SS1.png",
+        "assets/images/TheSourthLinkCover/SS2.png"
       ],
       "requirements": {
         "minimum": {
@@ -115,24 +115,29 @@
       "status": "available",
       "release": "v1.0.0",
       "developer": "KaeloDev",
-      "release_date": "",
-      "updated_at": "",
-      "image": "",
-      "gallery": [],
+      "release_date": "2026-11-26",
+      "updated_at": "2026-11-26",
+      "image": "assets/images/PAndB/PBm4rb.png",
+      "gallery": [
+        "assets/images/PAndB/d+9PGs.png",
+        "assets/images/PAndB/KPR3Gu.png",
+        "assets/images/PAndB/fpfJQS.png",
+        "assets/images/PAndB/1Ax8Zy.png"
+      ],
       "requirements": {
         "minimum": {
-          "os": "Por anunciar",
-          "processor": "Por anunciar",
-          "memory": "Por anunciar",
-          "graphics": "Por anunciar",
-          "storage": "Por anunciar"
+          "os": "Windows",
+          "processor": "Intel Core i3-4130 / AMD Ryzen 3 1200 (or any dual-core 2.0 GHz+ CPU)",
+          "memory": "4 GB RAM",
+          "graphics": "Intel HD Graphics 4400 / NVIDIA GeForce GT 710 / AMD Radeon R5 (DirectX 11 / Vulkan 1.0 compatible GPU)",
+          "storage": "500 MB available space (SSD recommended)"
         },
         "recommended": {
-          "os": "Por anunciar",
-          "processor": "Por anunciar",
-          "memory": "Por anunciar",
-          "graphics": "Por anunciar",
-          "storage": "Por anunciar"
+          "os": "Windows 10 / Windows 11 (64-bit), DirectX11",
+          "processor": "Intel Core i5-8400 / AMD Ryzen 5 2600 (or better)",
+          "memory": "8 GB RAM",
+          "graphics": "NVIDIA GeForce GTX 1050 / AMD Radeon RX 560 (or modern integrated graphics with Vulkan support)",
+          "storage": "500 MB available space (SSD recommended)"
         }
       },
       "social_links": [],
