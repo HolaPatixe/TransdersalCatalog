@@ -2,13 +2,13 @@
   "games": [
     {
       "id": "the-sourth-link-ch1",
-      "title": "Poppy Playtime: The Sourth Link \u2014 Chapter 1",
+      "title": "Poppy Playtime: The Sourth Link — Chapter 1",
       "shortTitle": "THE SOURTH LINK",
       "description": "Una nueva historia en el universo de The Sourth Link.",
-      "longDescription": "Ad\u00e9ntrate en una nueva historia ambientada en el universo de The Sourth Link.\n\nLa descripci\u00f3n completa, las caracter\u00edsticas y los detalles de jugabilidad se publicar\u00e1n a medida que avance el desarrollo.",
-      "genre": "Terror \u00b7 Aventura \u00b7 Fangame",
+      "longDescription": "Adéntrate en una nueva historia ambientada en el universo de The Sourth Link.\n\nLa descripción completa, las características y los detalles de jugabilidad se publicarán a medida que avance el desarrollo.",
+      "genre": "Terror · Aventura · Fangame",
       "status": "pre-alpha",
-      "release": "Build de prueba \u00b7 v0.0.1_1027bv0.1",
+      "release": "Build de prueba · v0.0.1_1027bv0.1",
       "image": "assets/images/TheSourthLinkCover.png",
       "gallery": [
         "assets/images/SS0.png",
@@ -104,6 +104,47 @@
       "donations": [],
       "updates": [],
       "is_fangame": false
+    },
+    {
+      "id": "pip-bite-daycare-shift",
+      "title": "Pip & Bite: Daycare Shift",
+      "shortTitle": "PIP & BITE",
+      "description": "Welcome to your new job at the daycare!",
+      "longDescription": "Welcome to your new job at the daycare!\n\nPip & Bite: Daycare Shift is a 16-bit retro mascot-horror game inspired by classic 90s edutainment titles. Your job seems simple: keep Pip happy, prepare his meals using the blender and kitchen tools, and survive all 6 shifts.\n\nJust remember the rules:\n\nRule #1: Keep Pip fed before his anger meter overflows.\n\nRule #2: Watch the fuse box when the lights go out.\n\nRule #3: Whatever happens after Shift 6... do not expect Alt + F4 to save you.\n\nFeatures\n\n6 Escalating Shifts + Secret Endgame: From innocent daycare prep to surviving BITE and uncovering what is locked behind the containment door.\n\nInteractive Kitchen Mechanics: Slice, blend, and combine ingredients—or use milk bottles to calm Pip down before it's too late.\n\nFourth-Wall Persistence: The game remembers when you try to run away.\n\nBilingual Support: Playable in English and Español (switch anytime in Options).\n\nControls\n\nMouse (Left Click / Drag): Interact with food, blender, scissors, and fuse box\n\nQ / E: Use milk bottle / Flashlight toggle\n\nWASD: Aim flashlight in the dark\n\nESC: Pause & Audio/Display Options\n\nF11: Toggle Fullscreen",
+      "genre": "Mascot Horror · Retro · Survival",
+      "status": "coming-soon",
+      "release": "P&BDSv1.0",
+      "developer": "KaeloDev",
+      "release_date": "",
+      "updated_at": "",
+      "image": "",
+      "gallery": [],
+      "requirements": {
+        "minimum": {
+          "os": "Por anunciar",
+          "processor": "Por anunciar",
+          "memory": "Por anunciar",
+          "graphics": "Por anunciar",
+          "storage": "Por anunciar"
+        },
+        "recommended": {
+          "os": "Por anunciar",
+          "processor": "Por anunciar",
+          "memory": "Por anunciar",
+          "graphics": "Por anunciar",
+          "storage": "Por anunciar"
+        }
+      },
+      "social_links": [],
+      "donations": [],
+      "updates": [],
+      "is_fangame": false,
+      "download_tag": "P&BDSv1.0",
+      "download_asset_name": "PIP.BITE.DAYCARE.SHIFT.zip",
+      "download_sha256": "db899804e2e1d2ae7e4d1a4a0dcb81ac239b5c924e50612cbc403d1d8fb5ce9b",
+      "download_size_bytes": 130224128,
+      "executable": "Pip&BiteDaycareShift_v1.0.0.exe",
+      "private_download": false
     }
   ]
 }
