@@ -119,6 +119,11 @@
       "updated_at": "2026-11-26",
       "image": "assets/images/PAndB/PBm4rb.png",
       "gallery": [
+          {
+                "type": "video",
+                "url": "https://www.youtube.com/watch?v=XdHIAAsO9Sw",
+                "title": "Tráiler"
+          },
         "assets/images/PAndB/d+9PGs.png",
         "assets/images/PAndB/KPR3Gu.png",
         "assets/images/PAndB/fpfJQS.png",
